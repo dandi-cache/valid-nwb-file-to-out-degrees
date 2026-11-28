@@ -1,0 +1,6 @@
+2026-11-28T12:30:45Z INFO Logging to /tmp/logs/update_2026-11-28T12-30-45Z.log.
+2026-11-28T12:30:45Z INFO Update valid-nwb-file-to-out-degrees (base directory /tmp).
+2026-11-28T12:30:48Z INFO Processing 0 items (222761 already recorded).
+2026-11-28T12:30:49Z INFO Wrote 222761 records to /tmp/derivatives/valid_nwb_file_to_out_degrees.zarr (0 new, 0 failed) in 0.0 min (peak memory 418 MiB).
+2026-11-28T12:30:49Z INFO Batch summary: considered=0 new=0 failed=0 left=0 stopped=none
+2026-11-28T12:30:49Z INFO Progress: 222,698 of 222,698 candidates recorded (100.0%).
