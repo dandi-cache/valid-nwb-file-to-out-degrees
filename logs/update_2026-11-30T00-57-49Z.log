@@ -1,0 +1,23 @@
+2026-11-30T00:57:49Z INFO Logging to /tmp/logs/update_2026-11-30T00-57-49Z.log.
+2026-11-30T00:57:49Z INFO Update valid-nwb-file-to-out-degrees (base directory /tmp).
+2026-11-30T00:57:51Z INFO Processing 17 items (222780 already recorded).
+2026-11-30T00:57:52Z INFO [1/17] 7967033d-4122-4c61-abfe-32d39e22fa56: 27 internal nodes; 1.0 s; peak memory 324 MiB.
+2026-11-30T00:57:54Z INFO [2/17] 7fb38074-47a6-4079-afad-fa4773d992e4: 27 internal nodes; 1.0 s; peak memory 324 MiB.
+2026-11-30T00:57:55Z INFO [3/17] 8010d1d4-d9ee-4588-9aff-8273826923e6: 27 internal nodes; 1.1 s; peak memory 324 MiB.
+2026-11-30T00:57:56Z INFO [4/17] 9616e158-a725-4835-b415-58cb2c813d9a: 27 internal nodes; 1.1 s; peak memory 324 MiB.
+2026-11-30T00:57:57Z INFO [5/17] a7c49719-a32d-459d-9aa9-8558826d61d0: 42 internal nodes; 1.1 s; peak memory 324 MiB.
+2026-11-30T00:57:58Z INFO [6/17] ab159b28-db03-4259-8c14-759a32a7e69d: 27 internal nodes; 1.1 s; peak memory 324 MiB.
+2026-11-30T00:57:59Z INFO [7/17] acfdf0cf-948d-4823-b77b-dd64fa4f52f8: 27 internal nodes; 1.1 s; peak memory 324 MiB.
+2026-11-30T00:58:01Z INFO [8/17] ae37677a-757e-44f6-82c4-d656f41961c7: 37 internal nodes; 1.9 s; peak memory 324 MiB.
+2026-11-30T00:58:02Z INFO [9/17] b783f229-39ce-477a-ac98-44d3f307a05c: 27 internal nodes; 1.1 s; peak memory 324 MiB.
+2026-11-30T00:58:03Z INFO [10/17] cc047dfe-47ac-4cb5-aa75-76d40f867162: 27 internal nodes; 1.0 s; peak memory 324 MiB.
+2026-11-30T00:58:04Z INFO [11/17] ccb1652c-28a5-45df-a9f9-2ead920f3277: 27 internal nodes; 1.0 s; peak memory 324 MiB.
+2026-11-30T00:58:06Z INFO [12/17] de096722-f12a-460d-a572-354092a36e8f: 50 internal nodes; 2.0 s; peak memory 324 MiB.
+2026-11-30T00:58:11Z INFO [13/17] ebbb8348-d5c8-4378-aa1d-8ed7a9f4859a: 86 internal nodes; 4.5 s; peak memory 324 MiB.
+2026-11-30T00:58:12Z INFO [14/17] f5d0d1a8-c258-4d31-8685-6a6e3dc571e9: 27 internal nodes; 1.0 s; peak memory 324 MiB.
+2026-11-30T00:58:15Z INFO [15/17] f9583287-ffd5-4d3b-874d-4ec292068c97: 62 internal nodes; 3.2 s; peak memory 324 MiB.
+2026-11-30T00:58:16Z INFO [16/17] fa9b984a-7286-4eb7-a621-d85cbd90669c: 27 internal nodes; 1.1 s; peak memory 324 MiB.
+2026-11-30T00:58:17Z INFO [17/17] fdf9b5fd-0a3c-417c-a719-26dfae1029e1: 27 internal nodes; 1.0 s; peak memory 324 MiB.
+2026-11-30T00:58:17Z INFO Wrote 222797 records to /tmp/derivatives/valid_nwb_file_to_out_degrees.zarr (17 new, 0 failed) in 0.4 min (peak memory 450 MiB).
+2026-11-30T00:58:17Z INFO Batch summary: considered=17 new=17 failed=0 left=0 stopped=none
+2026-11-30T00:58:17Z INFO Progress: 222,731 of 222,731 candidates recorded (100.0%).
