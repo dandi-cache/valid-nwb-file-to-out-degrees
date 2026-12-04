@@ -1,0 +1,18 @@
+2026-12-04T08:45:12Z INFO Logging to /tmp/logs/update_2026-12-04T08-45-12Z.log.
+2026-12-04T08:45:12Z INFO Update valid-nwb-file-to-out-degrees (base directory /tmp).
+2026-12-04T08:45:15Z INFO Processing 12 items (226061 already recorded).
+2026-12-04T08:45:16Z INFO [1/12] 28b20bc4-d6b1-4e58-a5f4-4800b9071087: 27 internal nodes; 1.3 s; peak memory 328 MiB.
+2026-12-04T08:45:17Z INFO [2/12] 28b47138-7960-4999-b050-2cda193cbfe8: 27 internal nodes; 1.1 s; peak memory 328 MiB.
+2026-12-04T08:45:18Z INFO [3/12] 28ebdd51-35a8-4563-8faf-62ca918b9aa2: 27 internal nodes; 1.3 s; peak memory 328 MiB.
+2026-12-04T08:45:19Z INFO [4/12] 2904074a-2576-4f2b-b3c5-75c4f862d4ee: 27 internal nodes; 1.1 s; peak memory 328 MiB.
+2026-12-04T08:45:23Z INFO [5/12] 2906ab51-c8a8-4134-b2c8-f9ec14c93759: 45 internal nodes; 3.5 s; peak memory 328 MiB.
+2026-12-04T08:45:24Z INFO [6/12] 29424ce7-c62e-4a54-be45-ac7f97be3e45: 27 internal nodes; 1.2 s; peak memory 328 MiB.
+2026-12-04T08:45:25Z INFO [7/12] 29b65542-649a-4b5f-a5f4-c2a94444f7d6: 27 internal nodes; 1.1 s; peak memory 328 MiB.
+2026-12-04T08:45:26Z INFO [8/12] 29ba8400-15a4-4a70-9d0e-e6086cae0bda: 27 internal nodes; 1.0 s; peak memory 328 MiB.
+2026-12-04T08:45:27Z INFO [9/12] 29c479b6-957e-4f0e-bd59-9ab3d439291a: 27 internal nodes; 1.2 s; peak memory 328 MiB.
+2026-12-04T08:45:29Z INFO [10/12] 29da649e-5209-4141-9c97-d9d85010dde5: 27 internal nodes; 1.3 s; peak memory 328 MiB.
+2026-12-04T08:45:30Z INFO [11/12] 2a808a42-e12a-47ee-80ed-472c3ad4b523: 27 internal nodes; 1.0 s; peak memory 328 MiB.
+2026-12-04T08:45:33Z INFO [12/12] 2aa6ea63-861f-4f71-888e-331f548d1c26: 38 internal nodes; 3.4 s; peak memory 328 MiB.
+2026-12-04T08:45:34Z INFO Wrote 226073 records to /tmp/derivatives/valid_nwb_file_to_out_degrees.zarr (12 new, 0 failed) in 0.3 min (peak memory 452 MiB).
+2026-12-04T08:45:34Z INFO Batch summary: considered=12 new=12 failed=0 left=0 stopped=none
+2026-12-04T08:45:34Z INFO Progress: 226,004 of 226,004 candidates recorded (100.0%).
