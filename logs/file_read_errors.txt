@@ -627672,3 +627672,375 @@ Traceback (most recent call last):
 remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
 
 
+Error while reading the NWB file for `1fce6136-8c26-42bc-b539-99a3700e6737`!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 55, in compute_out_degree_statistics
+    structure = dandi_cache.nwb.walk_structure(
+        content_id,
+        layout=dandi_cache.nwb.HDF5,
+        links=dandi_cache.nwb.LINKS_FOLLOWED,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 188, in walk_structure
+    h5py_file, remote_file = open_hdf5(s3.blob_url(content_id))
+                             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 136, in open_hdf5
+    remote_file = remfile.File(url=url)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+Error while reading the NWB file for `22098eed-4a09-493e-a6fe-329a30eeb7a5`!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 55, in compute_out_degree_statistics
+    structure = dandi_cache.nwb.walk_structure(
+        content_id,
+        layout=dandi_cache.nwb.HDF5,
+        links=dandi_cache.nwb.LINKS_FOLLOWED,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 188, in walk_structure
+    h5py_file, remote_file = open_hdf5(s3.blob_url(content_id))
+                             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 136, in open_hdf5
+    remote_file = remfile.File(url=url)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+Error while reading the NWB file for `283be484-5448-4041-9ba4-7dbe78786c68`!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 55, in compute_out_degree_statistics
+    structure = dandi_cache.nwb.walk_structure(
+        content_id,
+        layout=dandi_cache.nwb.HDF5,
+        links=dandi_cache.nwb.LINKS_FOLLOWED,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 188, in walk_structure
+    h5py_file, remote_file = open_hdf5(s3.blob_url(content_id))
+                             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 136, in open_hdf5
+    remote_file = remfile.File(url=url)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+Error while reading the NWB file for `29a8a7f0-91f8-4eeb-bdb5-0f4be81d8ccc`!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 55, in compute_out_degree_statistics
+    structure = dandi_cache.nwb.walk_structure(
+        content_id,
+        layout=dandi_cache.nwb.HDF5,
+        links=dandi_cache.nwb.LINKS_FOLLOWED,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 188, in walk_structure
+    h5py_file, remote_file = open_hdf5(s3.blob_url(content_id))
+                             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 136, in open_hdf5
+    remote_file = remfile.File(url=url)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+Error while reading the NWB file for `2b15f4ba-02a3-4b27-8a5b-9f138ab573b4`!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 55, in compute_out_degree_statistics
+    structure = dandi_cache.nwb.walk_structure(
+        content_id,
+        layout=dandi_cache.nwb.HDF5,
+        links=dandi_cache.nwb.LINKS_FOLLOWED,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 188, in walk_structure
+    h5py_file, remote_file = open_hdf5(s3.blob_url(content_id))
+                             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 136, in open_hdf5
+    remote_file = remfile.File(url=url)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+Error while reading the NWB file for `2f0c6b0f-dc77-4f99-8291-40182bb7c33d`!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 55, in compute_out_degree_statistics
+    structure = dandi_cache.nwb.walk_structure(
+        content_id,
+        layout=dandi_cache.nwb.HDF5,
+        links=dandi_cache.nwb.LINKS_FOLLOWED,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 188, in walk_structure
+    h5py_file, remote_file = open_hdf5(s3.blob_url(content_id))
+                             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 136, in open_hdf5
+    remote_file = remfile.File(url=url)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+Error while reading the NWB file for `4e1d297f-0b59-4c5f-9921-b6f2ae43fbb2`!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 55, in compute_out_degree_statistics
+    structure = dandi_cache.nwb.walk_structure(
+        content_id,
+        layout=dandi_cache.nwb.HDF5,
+        links=dandi_cache.nwb.LINKS_FOLLOWED,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 188, in walk_structure
+    h5py_file, remote_file = open_hdf5(s3.blob_url(content_id))
+                             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 136, in open_hdf5
+    remote_file = remfile.File(url=url)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+Error while reading the NWB file for `50735875-8d6c-4f03-b56b-42edee43966a`!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 55, in compute_out_degree_statistics
+    structure = dandi_cache.nwb.walk_structure(
+        content_id,
+        layout=dandi_cache.nwb.HDF5,
+        links=dandi_cache.nwb.LINKS_FOLLOWED,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 188, in walk_structure
+    h5py_file, remote_file = open_hdf5(s3.blob_url(content_id))
+                             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 136, in open_hdf5
+    remote_file = remfile.File(url=url)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+Error while reading the NWB file for `55b0eaf2-97db-4e54-945c-6bea7d076ea8`!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 55, in compute_out_degree_statistics
+    structure = dandi_cache.nwb.walk_structure(
+        content_id,
+        layout=dandi_cache.nwb.HDF5,
+        links=dandi_cache.nwb.LINKS_FOLLOWED,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 188, in walk_structure
+    h5py_file, remote_file = open_hdf5(s3.blob_url(content_id))
+                             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 136, in open_hdf5
+    remote_file = remfile.File(url=url)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+Error while reading the NWB file for `5634113c-8845-466b-b1c9-37dd0916b27a`!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 55, in compute_out_degree_statistics
+    structure = dandi_cache.nwb.walk_structure(
+        content_id,
+        layout=dandi_cache.nwb.HDF5,
+        links=dandi_cache.nwb.LINKS_FOLLOWED,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 188, in walk_structure
+    h5py_file, remote_file = open_hdf5(s3.blob_url(content_id))
+                             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 136, in open_hdf5
+    remote_file = remfile.File(url=url)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+Error while reading the NWB file for `57e4de6d-eb83-4c12-82b8-69fb1e719360`!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 55, in compute_out_degree_statistics
+    structure = dandi_cache.nwb.walk_structure(
+        content_id,
+        layout=dandi_cache.nwb.HDF5,
+        links=dandi_cache.nwb.LINKS_FOLLOWED,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 188, in walk_structure
+    h5py_file, remote_file = open_hdf5(s3.blob_url(content_id))
+                             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 136, in open_hdf5
+    remote_file = remfile.File(url=url)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+Error while reading the NWB file for `5d4e8cb2-4078-47fa-aca2-f92dc34bf0f4`!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 55, in compute_out_degree_statistics
+    structure = dandi_cache.nwb.walk_structure(
+        content_id,
+        layout=dandi_cache.nwb.HDF5,
+        links=dandi_cache.nwb.LINKS_FOLLOWED,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 188, in walk_structure
+    h5py_file, remote_file = open_hdf5(s3.blob_url(content_id))
+                             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 136, in open_hdf5
+    remote_file = remfile.File(url=url)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
